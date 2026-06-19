@@ -1,16 +1,19 @@
-/* Justificativa: Escolhemos o Bottom Tabs Navigation porque o app tem quatro seções principais que não dependem de uma sequência direta. Fica muito mais fácil pro usuário pular da leitura da estrutura ou dos temas anteriores direto para o rascunho sem perder o que estava fazendo ou precisar ficar usando botões de voltar na tela.
-*/
+/*Justificativa: Escolhemos o Bottom Tabs Navigation porque o app tem quatro seções principais que nao dependem de uma sequencia direta. Assim ele tambem nao vai perder seus rascunhos (na aba escrita por exemplo), nem ter que ficar usando botoes de voltar em excesso*/
 
 import React from 'react';
 import { NavigationContainer } from '@react-navigation/native';
 import { createBottomTabNavigator } from '@react-navigation/bottom-tabs';
 
 import Home from './telas/Home';
+
 import Estrutura from './telas/Estrutura';
+
 import Temas from './telas/Temas';
+
 import Rascunho from './telas/Rascunho';
 
 const Menu = createBottomTabNavigator();
+
 
 export default function App() {
   return (
